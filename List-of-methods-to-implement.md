@@ -11,7 +11,7 @@ append "$" at end of expression
 
 ## find
 
-"(?:" + value + ")"
+    "(?:" + value + ")"
 
 ## then (shorthand for find)
 
@@ -20,39 +20,54 @@ see "find" method
 ## maybe
 
 0 or N times
-"(?:" + value + ")?"
+
+    "(?:" + value + ")?"
 
 ## anything
+Matches everything
 
-(?:.*)
+    (?:.*)
 
 ## anythingBut
-"(?:[^" + value + "])"
+Matches everything excepting letter in given value
+
+    "(?:[^" + value + "])"
 
 ## something
-(?:.+)
+Matches at least one char
+
+    (?:.+)
 
 ## somethingBut
-"(?:[^" + value + "]+)"
+Matches at least one char not in value
+
+    "(?:[^" + value + "]+)"
 
 ## replace
-
 Return replaced string
 
 ## lineBreak
-"(?:(?:\n)|(?:\r\n))"
+Matches any linebreak
+
+    "(?:(?:\n)|(?:\r\n))"
 
 ## br (shorthand for lineBreak)
 see lineBreak
 
 ## tab
-"\t"
+Should match tab char
+
+    "\t"
 
 ## word
-"\w+"
+Matches at least one word
+
+     "\w+"
 
 ## anyOf
-"(?:[" + value + "])"
+Matches any char in value
+
+     "(?:[" + value + "])"
 
 ## any (shorthand for anyOf)
 see AnyOf
