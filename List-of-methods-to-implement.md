@@ -31,7 +31,7 @@ Matches everything
 ## anythingBut
 Matches everything excepting letter in given value
 
-    "(?:[^" + value + "])"
+    "(?:[^" + value + "]*)"
 
 ## something
 Matches at least one char
