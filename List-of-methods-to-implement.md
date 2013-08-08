@@ -1,6 +1,10 @@
-This methods should be implemented:
+Whole methods should "quote" value excpeting "add". Use regex method to quote if your language gives it. If not, you must find a way to quote values before to be added in compilable expression.
+
+Those methods should be implemented:
 ## add
-append a transformed value to internal expression that will be compiled
+Append a transformed value to internal expression that will be compiled.
+
+As possible, this method should be "private".
 
 ## startOfLine
 
