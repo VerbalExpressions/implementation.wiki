@@ -89,7 +89,7 @@ to be discuss
 If true, remove modifier "m"
 
 ## multiple
-to be discuss
+to be discuss => issue #2
 
 ## or
 Split expression with "|", to be discuss
