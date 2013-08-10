@@ -1,4 +1,4 @@
-Whole methods should "quote" value excpeting "add". Use regex method to quote if your language gives it. If not, you must find a way to quote values before to be added in compilable expression.
+Whole methods should "quote" value expecting "add". Use regex method to quote if your language gives it. If not, you must find a way to quote values before to be added in compilable expression.
 
 Those methods should be implemented:
 ## add
