@@ -83,7 +83,7 @@ To be discuss
 Append modifier "i"
 
 ## stopAtFirst
-to be discuss
+Remove modifier "g" if "true", else append modifier "g"
 
 ## searchOneLine
 If true, remove modifier "m"
