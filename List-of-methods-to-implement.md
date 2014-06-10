@@ -94,7 +94,7 @@ to be discuss => issue #2
 ## or
 Split expression with "|", to be discuss
 
-## begindCapture
+## beginCapture
 Initiate capture
 
 ## endCapture
