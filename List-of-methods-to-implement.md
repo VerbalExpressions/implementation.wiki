@@ -99,3 +99,9 @@ Initiate capture
 
 ## endCapture
 Stop capturing elements
+
+## whitespace
+Matches whitespace `\\s`.
+
+## oneOrMore
+Repeats the previous at least once.
