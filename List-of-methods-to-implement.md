@@ -23,7 +23,7 @@ see "find" method
 
 ## maybe
 
-0 or N times
+0 or 1 times
 
     "(?:" + value + ")?"
 
